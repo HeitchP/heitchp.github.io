@@ -1,0 +1,13 @@
+# Private / local-only files (do not publish to GitHub Pages)
+Transcript.pdf
+admin.html
+admin.js
+loadContent.js
+
+# Unused local image backups
+asset_blue.jpg
+sbu.jpg
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
