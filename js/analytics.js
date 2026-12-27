@@ -17,6 +17,7 @@
     if (location.protocol === 'file:') return;
     if (isLocalhost && !CONFIG.enableLocalhost) return;
     if (navigator.webdriver === true) return;
+    try { if (window.self !== window.top) return; } catch (e) { return; }
 
     var COLLECT_URL = isLocalhost ? 'http://127.0.0.1:8787/collect' : CONFIG.endpoint;
 
