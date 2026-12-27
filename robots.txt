@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heitchp.github.io/sitemap.xml
