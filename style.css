@@ -1734,7 +1734,8 @@ body.dark-mode .glass-btn {
 }
 
 body.dark-mode .admin-link,
-body.dark-mode .copyright {
+body.dark-mode .copyright,
+body.dark-mode .privacy-note {
     color: #dbeafe;
 }
 
@@ -1746,6 +1747,13 @@ body.dark-mode .copyright {
 .copyright {
     color: var(--bg-main);
     font-size: 0.88rem;
+}
+
+.privacy-note {
+    color: var(--bg-main);
+    font-size: 0.78rem;
+    opacity: 0.82;
+    margin-top: 0.35rem;
 }
 
 /* Responsive Styles */

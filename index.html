@@ -8,6 +8,7 @@
     <!-- Using Lora for an academic, sophisticated look -->
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="/js/analytics.js" defer></script>
 </head>
 <body>
     <!-- Ambient glowing backdrop blobs for glassmorphism refraction -->
@@ -20,7 +21,7 @@
 
     <nav class="navbar">
         <div class="nav-content">
-            <a href="#home" class="logo-container">
+            <a href="#home" class="logo-container" data-track="nav-logo">
                 <!-- SVG Minimal Abstract Logo (Coupled Oscillators + Gaussian Curve) -->
                 <svg class="abstract-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                     <path class="logo-curve" d="M 10 80 Q 30 80 50 20 Q 70 80 90 80" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
@@ -34,41 +35,41 @@
             
             <!-- Desktop Nav Links -->
             <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#academic">Academic</a></li>
-                <li><a href="#workshops">Workshops</a></li>
-                <li><a href="#blog">Updates</a></li>
-                <li><a href="#references">References</a></li>
-                <li><a href="games.html">Games</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer" class="nav-github-link"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.72rem;"></i></a></li>
-                <li><button id="darkModeToggle" class="icon-btn" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button></li>
+                <li><a href="#about" data-track="nav-about">About</a></li>
+                <li><a href="#skills" data-track="nav-skills">Skills</a></li>
+                <li><a href="#experience" data-track="nav-experience">Experience</a></li>
+                <li><a href="#education" data-track="nav-education">Education</a></li>
+                <li><a href="#academic" data-track="nav-academic">Academic</a></li>
+                <li><a href="#workshops" data-track="nav-workshops">Workshops</a></li>
+                <li><a href="#blog" data-track="nav-updates">Updates</a></li>
+                <li><a href="#references" data-track="nav-references">References</a></li>
+                <li><a href="games.html" data-track="nav-games">Games</a></li>
+                <li><a href="#contact" data-track="nav-contact">Contact</a></li>
+                <li><a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer" class="nav-github-link" data-track="nav-github"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.72rem;"></i></a></li>
+                <li><button id="darkModeToggle" class="icon-btn" aria-label="Toggle Dark Mode" data-track="nav-theme-toggle"><i class="fas fa-moon"></i></button></li>
             </ul>
 
             <!-- Mobile Controls -->
             <div class="mobile-nav-actions">
-                <button id="mobileDarkModeToggle" class="icon-btn" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
-                <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+                <button id="mobileDarkModeToggle" class="icon-btn" aria-label="Toggle Dark Mode" data-track="mobile-theme-toggle"><i class="fas fa-moon"></i></button>
+                <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-track="mobile-menu-toggle"><i class="fas fa-bars"></i></button>
             </div>
         </div>
 
         <!-- Mobile Drawer / Navigator Menu Container -->
         <div class="mobile-nav-menu" id="mobileNavMenu">
             <ul class="mobile-nav-links">
-                <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
-                <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
-                <li><a href="#experience"><i class="fas fa-briefcase"></i> Experience</a></li>
-                <li><a href="#education"><i class="fas fa-graduation-cap"></i> Education</a></li>
-                <li><a href="#academic"><i class="fas fa-award"></i> Academic</a></li>
-                <li><a href="#workshops"><i class="fas fa-users"></i> Workshops & Schools</a></li>
-                <li><a href="#blog"><i class="fas fa-newspaper"></i> News & Updates</a></li>
-                <li><a href="#references"><i class="fas fa-users-rectangle"></i> References</a></li>
-                <li><a href="games.html"><i class="fas fa-gamepad"></i> Games & Simulations</a></li>
-                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
-                <li><a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub Profile & Repos <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a></li>
+                <li><a href="#about" data-track="mobile-nav-about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="#skills" data-track="mobile-nav-skills"><i class="fas fa-code"></i> Skills</a></li>
+                <li><a href="#experience" data-track="mobile-nav-experience"><i class="fas fa-briefcase"></i> Experience</a></li>
+                <li><a href="#education" data-track="mobile-nav-education"><i class="fas fa-graduation-cap"></i> Education</a></li>
+                <li><a href="#academic" data-track="mobile-nav-academic"><i class="fas fa-award"></i> Academic</a></li>
+                <li><a href="#workshops" data-track="mobile-nav-workshops"><i class="fas fa-users"></i> Workshops & Schools</a></li>
+                <li><a href="#blog" data-track="mobile-nav-updates"><i class="fas fa-newspaper"></i> News & Updates</a></li>
+                <li><a href="#references" data-track="mobile-nav-references"><i class="fas fa-users-rectangle"></i> References</a></li>
+                <li><a href="games.html" data-track="mobile-nav-games"><i class="fas fa-gamepad"></i> Games & Simulations</a></li>
+                <li><a href="#contact" data-track="mobile-nav-contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer" data-track="mobile-nav-github"><i class="fab fa-github"></i> GitHub Profile & Repos <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a></li>
             </ul>
         </div>
     </nav>
@@ -86,44 +87,44 @@
                 <h2 class="subtitle" id="hero-subtitle" data-editable="text">M.Sc. Student in Statistical Physics & Complex Systems</h2>
                 <p class="tagline" id="hero-tagline" data-editable="text">Bridging Statistical Mechanics, Machine Learning, and Neural Dynamics.</p>
                 <div class="hero-buttons">
-                    <a href="#about" class="btn">Explore My Work</a>
+                    <a href="#about" class="btn" data-track="hero-explore-work">Explore My Work</a>
                 </div>
             </div>
         </div>
 
         <!-- Optional Low-Performance / Static Mode Resume Pill -->
-        <button type="button" id="simPerfBtn" class="sim-perf-btn" aria-label="Resume background animation" title="Animation paused to save performance. Click to enable.">
+        <button type="button" id="simPerfBtn" class="sim-perf-btn" aria-label="Resume background animation" title="Animation paused to save performance. Click to enable." data-track="sim-perf-resume">
             <i class="fas fa-play" aria-hidden="true"></i> <span>Static · Enable Motion</span>
         </button>
 
         <!-- Swipe / Click Hero Simulation Switcher -->
         <div class="sim-switcher" role="tablist" aria-label="Background physics simulation">
-            <button type="button" id="simPrevBtn" class="sim-arrow-btn" aria-label="Previous simulation" title="Previous simulation (or swipe)">
+            <button type="button" id="simPrevBtn" class="sim-arrow-btn" aria-label="Previous simulation" title="Previous simulation (or swipe)" data-track="sim-prev">
                 <i class="fas fa-chevron-left"></i>
             </button>
             <div class="sim-dots" role="presentation">
-                <button type="button" class="sim-pill is-active" role="tab" aria-selected="true" data-sim="vicsek">Active Matter</button>
-                <button type="button" class="sim-pill" role="tab" aria-selected="false" data-sim="ba">BA Network</button>
-                <button type="button" class="sim-pill" role="tab" aria-selected="false" data-sim="ising">Ising / EA</button>
-                <button type="button" class="sim-pill" role="tab" aria-selected="false" data-sim="life">Game of Life</button>
+                <button type="button" class="sim-pill is-active" role="tab" aria-selected="true" data-sim="vicsek" data-track="sim-tab-active-matter">Active Matter</button>
+                <button type="button" class="sim-pill" role="tab" aria-selected="false" data-sim="ba" data-track="sim-tab-ba-network">BA Network</button>
+                <button type="button" class="sim-pill" role="tab" aria-selected="false" data-sim="ising" data-track="sim-tab-ising-ea">Ising / EA</button>
+                <button type="button" class="sim-pill" role="tab" aria-selected="false" data-sim="life" data-track="sim-tab-game-of-life">Game of Life</button>
             </div>
-            <button type="button" id="simNextBtn" class="sim-arrow-btn" aria-label="Next simulation" title="Next simulation (or swipe)">
+            <button type="button" id="simNextBtn" class="sim-arrow-btn" aria-label="Next simulation" title="Next simulation (or swipe)" data-track="sim-next">
                 <i class="fas fa-chevron-right"></i>
             </button>
         </div>
 
         <!-- Floating Live Observable Plot (adapts to active simulation) -->
-        <aside id="degreePlotWidget" class="degree-plot-widget" role="button" tabindex="0" aria-expanded="false" aria-label="Live simulation plot. Click to expand." title="Click to expand live plot">
+        <aside id="degreePlotWidget" class="degree-plot-widget" role="button" tabindex="0" aria-expanded="false" aria-label="Live simulation plot. Click to expand." title="Click to expand live plot" data-track="plot-widget-toggle">
             <div class="degree-plot-header">
                 <div class="degree-plot-title-group">
                     <span class="degree-phase-dot" id="degreePhaseDot" aria-hidden="true"></span>
                     <span class="degree-plot-title" id="degreePlotTitle">Φ(t)</span>
-                    <span class="degree-plot-subtitle" id="degreePhaseLabel">Vicsek · Flocking</span>
+                    <span class="degree-plot-subtitle" id="degreePhaseLabel">Boids · Flocking</span>
                 </div>
                 <div class="degree-plot-actions">
-                    <button type="button" id="degreeScaleToggle" class="degree-mini-btn" aria-label="Switch between linear and log-log scale" title="Toggle Linear / Log-Log scale">Log–Log</button>
-                    <button type="button" id="simAutoBtn" class="degree-mini-btn is-active" style="display: none;" aria-label="Toggle automatic parameter sweep" title="Auto-sweep parameter">Auto</button>
-                    <button type="button" id="degreeCloseBtn" class="degree-close-btn" aria-label="Collapse live plot" title="Collapse">
+                    <button type="button" id="degreeScaleToggle" class="degree-mini-btn" aria-label="Switch between linear and log-log scale" title="Toggle Linear / Log-Log scale" data-track="plot-mode-toggle">Log–Log</button>
+                    <button type="button" id="simAutoBtn" class="degree-mini-btn is-active" style="display: none;" aria-label="Toggle automatic parameter sweep" title="Auto-sweep parameter" data-track="plot-auto-toggle">Auto</button>
+                    <button type="button" id="degreeCloseBtn" class="degree-close-btn" aria-label="Collapse live plot" title="Collapse" data-track="plot-close">
                         <i class="fas fa-times"></i>
                     </button>
                 </div>
@@ -541,22 +542,22 @@
                 <p class="contact-item">
                     <i class="fas fa-envelope contact-icon"></i>
                     <span class="contact-label"><strong>Emails:</strong></span>
-                    <a href="mailto:alireza.haghparast2001@gmail.com" class="contact-val">alireza.haghparast2001@gmail.com</a>
+                    <a href="mailto:alireza.haghparast2001@gmail.com" class="contact-val" data-track="contact-email-personal">alireza.haghparast2001@gmail.com</a>
                 </p>
                 <p class="contact-item">
                     <i class="fas fa-university contact-icon"></i>
                     <span class="contact-label"><strong>University email:</strong></span>
-                    <a href="mailto:a_haghparastkojoury@sbu.ac.ir" class="contact-val">a_haghparastkojoury@sbu.ac.ir</a>
+                    <a href="mailto:a_haghparastkojoury@sbu.ac.ir" class="contact-val" data-track="contact-email-university">a_haghparastkojoury@sbu.ac.ir</a>
                 </p>
                 <p class="contact-item">
                     <i class="fas fa-phone contact-icon"></i>
                     <span class="contact-label"><strong>Phone:</strong></span>
-                    <a href="tel:+989126830553" class="contact-val">+98 (912) 683-0553</a>
+                    <a href="tel:+989126830553" class="contact-val" data-track="contact-phone">+98 (912) 683-0553</a>
                 </p>
                 <p class="contact-item">
                     <i class="fab fa-telegram-plane contact-icon"></i>
                     <span class="contact-label"><strong>Telegram:</strong></span>
-                    <a href="https://t.me/HeitchP" target="_blank" rel="noopener noreferrer" class="contact-val">@HeitchP</a>
+                    <a href="https://t.me/HeitchP" target="_blank" rel="noopener noreferrer" class="contact-val" data-track="contact-telegram">@HeitchP</a>
                 </p>
                 <p class="contact-item">
                     <i class="fas fa-map-marker-alt contact-icon"></i>
@@ -566,13 +567,14 @@
             </div>
             
             <div class="social-links mt-3">
-                <a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn"><i class="fab fa-github"></i> GitHub Profile & Repos</a>
-                <a href="https://www.linkedin.com/in/alireza-haghparastkojoury/" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                <a href="https://t.me/HeitchP" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn"><i class="fab fa-telegram"></i> Telegram</a>
-                <a href="https://www.reddit.com/user/Aurliano10/" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn"><i class="fab fa-reddit-alien"></i> Reddit</a>
+                <a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn" data-track="social-github"><i class="fab fa-github"></i> GitHub Profile & Repos</a>
+                <a href="https://www.linkedin.com/in/alireza-haghparastkojoury/" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn" data-track="social-linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://t.me/HeitchP" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn" data-track="social-telegram"><i class="fab fa-telegram"></i> Telegram</a>
+                <a href="https://www.reddit.com/user/Aurliano10/" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn" data-track="social-reddit"><i class="fab fa-reddit-alien"></i> Reddit</a>
             </div>
             
             <p class="copyright">&copy; 2026 Alireza Haghparast. All rights reserved.</p>
+            <p class="privacy-note">Anonymous cookieless analytics.</p>
         </div>
     </footer>
 

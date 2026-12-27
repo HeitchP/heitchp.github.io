@@ -1058,7 +1058,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const ACTIVE_MODES = ['vicsek', 'boids', 'abp'];
         const ACTIVE_LABELS = { vicsek: 'Vicsek', boids: 'Boids', abp: 'Active Gas' };
 
-        let activeMode = 'vicsek'; // 'vicsek' | 'boids' | 'abp'
+        let activeMode = 'boids'; // 'vicsek' | 'boids' | 'abp'
         let vicsekAgents = [];
         let vicsekEta = 0.24; // noise / rotational diffusion in [0, 1]
         let vicsekAutoSweep = true;
@@ -1254,18 +1254,20 @@ document.addEventListener('DOMContentLoaded', () => {
                     const maxPullR = Math.max(width, height) * 0.62;
                     if (dist > 1 && dist < maxPullR) {
                         const radialAngle = Math.atan2(ady, adx);
+                        // Choose CW or CCW based on each agent's own angular momentum around the portrait
+                        const spinSign = Math.sin(a.angle - radialAngle) >= 0 ? 1 : -1;
                         let desiredAngle;
                         let blend;
                         if (dist < avatarBeacon.r + 16) {
                             desiredAngle = radialAngle + Math.PI;
                             blend = 0.55 * Math.max(attrScale, 0.45);
                         } else if (dist < orbitR + 48) {
-                            const tangentAngle = radialAngle + Math.PI * 0.5;
+                            const tangentAngle = radialAngle + spinSign * Math.PI * 0.5;
                             const radialCorrection = (dist - orbitR) * 0.012;
-                            desiredAngle = tangentAngle - radialCorrection;
+                            desiredAngle = tangentAngle - spinSign * radialCorrection;
                             blend = 0.48 * attrScale;
                         } else {
-                            desiredAngle = radialAngle + 0.22;
+                            desiredAngle = radialAngle + spinSign * 0.22;
                             blend = (0.18 * (1 - dist / maxPullR) + 0.05) * attrScale;
                         }
                         const diff = Math.atan2(Math.sin(desiredAngle - targetAngle), Math.cos(desiredAngle - targetAngle));

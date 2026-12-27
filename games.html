@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="/js/analytics.js" defer></script>
     <style>
         .games-hero {
             padding: 8.5rem 2rem 3.5rem;
@@ -115,7 +116,7 @@
 
     <nav class="navbar">
         <div class="nav-content">
-            <a href="index.html#home" class="logo-container">
+            <a href="index.html#home" class="logo-container" data-track="games-nav-logo">
                 <svg class="abstract-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                     <path class="logo-curve" d="M 10 80 Q 30 80 50 20 Q 70 80 90 80" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
                     <circle class="logo-node node-1" cx="30" cy="55" r="4" fill="currentColor"/>
@@ -127,41 +128,41 @@
             </a>
             <!-- Desktop Nav Links -->
             <ul class="nav-links">
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#skills">Skills</a></li>
-                <li><a href="index.html#experience">Experience</a></li>
-                <li><a href="index.html#education">Education</a></li>
-                <li><a href="index.html#academic">Academic</a></li>
-                <li><a href="index.html#workshops">Workshops</a></li>
-                <li><a href="index.html#blog">Updates</a></li>
-                <li><a href="index.html#references">References</a></li>
-                <li><a href="games.html" class="active-tab">Games</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
-                <li><a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer" class="nav-github-link"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.72rem;"></i></a></li>
-                <li><button id="darkModeToggle" class="icon-btn" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button></li>
+                <li><a href="index.html#about" data-track="games-nav-about">About</a></li>
+                <li><a href="index.html#skills" data-track="games-nav-skills">Skills</a></li>
+                <li><a href="index.html#experience" data-track="games-nav-experience">Experience</a></li>
+                <li><a href="index.html#education" data-track="games-nav-education">Education</a></li>
+                <li><a href="index.html#academic" data-track="games-nav-academic">Academic</a></li>
+                <li><a href="index.html#workshops" data-track="games-nav-workshops">Workshops</a></li>
+                <li><a href="index.html#blog" data-track="games-nav-updates">Updates</a></li>
+                <li><a href="index.html#references" data-track="games-nav-references">References</a></li>
+                <li><a href="games.html" class="active-tab" data-track="games-nav-games">Games</a></li>
+                <li><a href="index.html#contact" data-track="games-nav-contact">Contact</a></li>
+                <li><a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer" class="nav-github-link" data-track="games-nav-github"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.72rem;"></i></a></li>
+                <li><button id="darkModeToggle" class="icon-btn" aria-label="Toggle Dark Mode" data-track="games-theme-toggle"><i class="fas fa-moon"></i></button></li>
             </ul>
 
             <!-- Mobile Controls -->
             <div class="mobile-nav-actions">
-                <button id="mobileDarkModeToggle" class="icon-btn" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
-                <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+                <button id="mobileDarkModeToggle" class="icon-btn" aria-label="Toggle Dark Mode" data-track="games-mobile-theme-toggle"><i class="fas fa-moon"></i></button>
+                <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" data-track="games-mobile-menu-toggle"><i class="fas fa-bars"></i></button>
             </div>
         </div>
 
         <!-- Mobile Drawer / Navigator Menu Container -->
         <div class="mobile-nav-menu" id="mobileNavMenu">
             <ul class="mobile-nav-links">
-                <li><a href="index.html#about"><i class="fas fa-user"></i> About</a></li>
-                <li><a href="index.html#skills"><i class="fas fa-code"></i> Skills</a></li>
-                <li><a href="index.html#experience"><i class="fas fa-briefcase"></i> Experience</a></li>
-                <li><a href="index.html#education"><i class="fas fa-graduation-cap"></i> Education</a></li>
-                <li><a href="index.html#academic"><i class="fas fa-award"></i> Academic</a></li>
-                <li><a href="index.html#workshops"><i class="fas fa-users"></i> Workshops & Schools</a></li>
-                <li><a href="index.html#blog"><i class="fas fa-newspaper"></i> News & Updates</a></li>
-                <li><a href="index.html#references"><i class="fas fa-users-rectangle"></i> References</a></li>
-                <li><a href="games.html" class="active-tab"><i class="fas fa-gamepad"></i> Games & Simulations</a></li>
-                <li><a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub Profile & Repos <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a></li>
-                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="index.html#about" data-track="games-mobile-nav-about"><i class="fas fa-user"></i> About</a></li>
+                <li><a href="index.html#skills" data-track="games-mobile-nav-skills"><i class="fas fa-code"></i> Skills</a></li>
+                <li><a href="index.html#experience" data-track="games-mobile-nav-experience"><i class="fas fa-briefcase"></i> Experience</a></li>
+                <li><a href="index.html#education" data-track="games-mobile-nav-education"><i class="fas fa-graduation-cap"></i> Education</a></li>
+                <li><a href="index.html#academic" data-track="games-mobile-nav-academic"><i class="fas fa-award"></i> Academic</a></li>
+                <li><a href="index.html#workshops" data-track="games-mobile-nav-workshops"><i class="fas fa-users"></i> Workshops & Schools</a></li>
+                <li><a href="index.html#blog" data-track="games-mobile-nav-updates"><i class="fas fa-newspaper"></i> News & Updates</a></li>
+                <li><a href="index.html#references" data-track="games-mobile-nav-references"><i class="fas fa-users-rectangle"></i> References</a></li>
+                <li><a href="games.html" class="active-tab" data-track="games-mobile-nav-games"><i class="fas fa-gamepad"></i> Games & Simulations</a></li>
+                <li><a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer" data-track="games-mobile-nav-github"><i class="fab fa-github"></i> GitHub Profile & Repos <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i></a></li>
+                <li><a href="index.html#contact" data-track="games-mobile-nav-contact"><i class="fas fa-envelope"></i> Contact</a></li>
             </ul>
         </div>
     </nav>
@@ -189,7 +190,7 @@
                     </div>
                     <div class="game-card-footer">
                         <span style="font-size: 0.85rem; color: var(--text-muted);"><i class="fas fa-code-branch"></i> Simulation</span>
-                        <a href="#" class="game-link-btn glass-btn" onclick="alert('Simulation slot ready! Place your HTML or hosted link here.'); return false;">Launch <i class="fas fa-play" style="font-size: 0.75rem;"></i></a>
+                        <a href="#" class="game-link-btn glass-btn" data-track="game-launch-ising" onclick="alert('Simulation slot ready! Place your HTML or hosted link here.'); return false;">Launch <i class="fas fa-play" style="font-size: 0.75rem;"></i></a>
                     </div>
                 </div>
 
@@ -205,7 +206,7 @@
                     </div>
                     <div class="game-card-footer">
                         <span style="font-size: 0.85rem; color: var(--text-muted);"><i class="fas fa-code-branch"></i> Simulation</span>
-                        <a href="#" class="game-link-btn glass-btn" onclick="alert('Simulation slot ready! Place your HTML or hosted link here.'); return false;">Launch <i class="fas fa-play" style="font-size: 0.75rem;"></i></a>
+                        <a href="#" class="game-link-btn glass-btn" data-track="game-launch-kuramoto" onclick="alert('Simulation slot ready! Place your HTML or hosted link here.'); return false;">Launch <i class="fas fa-play" style="font-size: 0.75rem;"></i></a>
                     </div>
                 </div>
 
@@ -221,7 +222,7 @@
                     </div>
                     <div class="game-card-footer">
                         <span style="font-size: 0.85rem; color: var(--text-muted);"><i class="fas fa-code-branch"></i> Simulation</span>
-                        <a href="#" class="game-link-btn glass-btn" onclick="alert('Simulation slot ready! Place your HTML or hosted link here.'); return false;">Launch <i class="fas fa-play" style="font-size: 0.75rem;"></i></a>
+                        <a href="#" class="game-link-btn glass-btn" data-track="game-launch-life-sandpile" onclick="alert('Simulation slot ready! Place your HTML or hosted link here.'); return false;">Launch <i class="fas fa-play" style="font-size: 0.75rem;"></i></a>
                     </div>
                 </div>
 
@@ -237,7 +238,7 @@
                     </div>
                     <div class="game-card-footer">
                         <span style="font-size: 0.85rem; color: var(--text-muted);"><i class="fas fa-code-branch"></i> Simulation</span>
-                        <a href="#" class="game-link-btn glass-btn" onclick="alert('Simulation slot ready! Place your HTML or hosted link here.'); return false;">Launch <i class="fas fa-play" style="font-size: 0.75rem;"></i></a>
+                        <a href="#" class="game-link-btn glass-btn" data-track="game-launch-traffic-percolation" onclick="alert('Simulation slot ready! Place your HTML or hosted link here.'); return false;">Launch <i class="fas fa-play" style="font-size: 0.75rem;"></i></a>
                     </div>
                 </div>
 
@@ -264,10 +265,11 @@
     <footer class="footer">
         <div class="container">
             <div class="social-links">
-                <a href="index.html" class="social-btn glass-btn"><i class="fas fa-arrow-left"></i> Back to Main Portfolio</a>
-                <a href="https://github.com/HeitchP" target="_blank" class="social-btn glass-btn"><i class="fab fa-github"></i> GitHub Profile</a>
+                <a href="index.html" class="social-btn glass-btn" data-track="games-footer-back-portfolio"><i class="fas fa-arrow-left"></i> Back to Main Portfolio</a>
+                <a href="https://github.com/HeitchP" target="_blank" rel="noopener noreferrer" class="social-btn glass-btn" data-track="games-footer-github"><i class="fab fa-github"></i> GitHub Profile</a>
             </div>
             <p class="copyright">&copy; 2026 Alireza Haghparast. All rights reserved.</p>
+            <p class="privacy-note">Anonymous cookieless analytics.</p>
         </div>
     </footer>
 
